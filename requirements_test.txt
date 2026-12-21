@@ -1,4 +1,6 @@
 # Test and lint dependencies. The pytest plugin pins a matching homeassistant.
 pytest-homeassistant-custom-component==0.13.375
+# Not pinned by the plugin, whose fixtures patch a function that 10.0 removed.
+habluetooth<10
 python-nmap==0.7.1
 ruff==0.17.7
