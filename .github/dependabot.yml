@@ -12,6 +12,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # Breaks the test plugin's fixtures; see requirements_test.txt.
+      - dependency-name: habluetooth
+        versions: [">=10"]
   - package-ecosystem: npm
     directory: /
     schedule:
