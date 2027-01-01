@@ -3,5 +3,5 @@ pytest-homeassistant-custom-component==0.13.375
 # Not pinned by the plugin, whose fixtures patch a function that 10.0 removed.
 # Dependabot is told to skip 10+ too; lift both once a newer plugin supports it.
 habluetooth<10
-python-nmap==0.7.1
+python-nmap==0.8.3
 ruff==0.17.8
