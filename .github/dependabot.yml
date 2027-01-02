@@ -16,6 +16,9 @@ updates:
       # Breaks the test plugin's fixtures; see requirements_test.txt.
       - dependency-name: habluetooth
         versions: [">=10"]
+      # Renamed its module and needs Python 3.14; see requirements_test.txt.
+      - dependency-name: python-nmap
+        versions: [">=0.8"]
   - package-ecosystem: npm
     directory: /
     schedule:
